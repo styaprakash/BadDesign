@@ -1,0 +1,3 @@
+Hello world!
+pic.jpg
+This is a good Document Editor.
